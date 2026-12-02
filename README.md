@@ -38,10 +38,11 @@ Trabalho diariamente com **BI, dados e Qlik Sense** no **SEWE Group** e construo
 
 | Projeto | Descrição | Stack principal |
 | :--- | :--- | :--- |
-| 🚀 **[DataPilot](https://github.com/Renanmrqs/DataPilot)** | Conecta ETL, PostgreSQL, FastAPI, Qlik Sense e IA para transformar métricas confiáveis em insights explicáveis. | Python · FastAPI · PostgreSQL · Qlik |
-| 🎬 **[CineRAG Analytics](https://github.com/Renanmrqs/cinerag-frontend)** | Aplicação web para análise de sentimentos de filmes com assistente de IA e API própria em Python. | JavaScript · Python · IA / RAG |
+| 🚀 **[DataPilot](https://github.com/Renanmrqs/DataPilot)** | Painel analítico com assistente em linguagem natural sobre métricas calculadas em SQL/Python ([Demo](https://data-pilot-neon.vercel.app/)). | Python · FastAPI · PostgreSQL · Qlik |
+| 🛡️ **[ToxiBlock](https://github.com/Renanmrqs/ToxiBlock)** | Extensão Chrome que aplica blur em tempo real em comentários tóxicos no YouTube e X/Twitter ([Chrome Web Store](https://chromewebstore.google.com/detail/gbdijbaipjncfbjecgpfbbadhnibchha)). | JavaScript · Manifest V3 · FastAPI · ML |
+| 🎬 **[CineRAG Analytics](https://github.com/Renanmrqs/cinerag-frontend)** | Análise de sentimentos de filmes com assistente de IA e API própria em Python ([Demo](https://cinerag-analytics.vercel.app)). | JavaScript · Python · IA / RAG |
 | 🏋️ **[Gym API](https://github.com/Renanmrqs/Gym-Api)** | API REST para gestão de usuários e treinos ([Swagger](https://gym-api-08pc.onrender.com/docs)). | FastAPI · PostgreSQL · SQLAlchemy |
-| 🤖 **[SentimentAI](https://github.com/Renanmrqs/SentimentAI)** | Classificação de sentimentos em avaliações de filmes com Machine Learning e NLP. | Python · Pandas · NLP / ML |
+| 🤖 **[SentimentAI](https://github.com/Renanmrqs/SentimentAI)** | Modelo de Machine Learning e NLP para classificação de sentimentos e toxicidade. | Python · scikit-learn · NLP / ML |
 
 ---
 
